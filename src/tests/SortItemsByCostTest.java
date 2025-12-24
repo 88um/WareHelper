@@ -201,13 +201,7 @@ public class SortItemsByCostTest {
         storage.commitTransaction();
     }
 
-    /**
-     * Retrieves the highest category ID from the database.
-     */
-    private int getMaxCategoryId() {
-        return storageCrud.getNextId(Category.TABLE_NAME);
-    }
-
+    
     /*
      * Test reading all items sorted by cost in ascending order. On empty database,
      * expect an empty JSON array.
